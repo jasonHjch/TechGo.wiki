@@ -5,7 +5,7 @@ Welcome to the TechGo wiki!
 ### 1.2 C++
 ### 1.3 GO
 ## 2. 工具
-### [2.1 ZooKeeper](https://github.com/jasonHjch/learnPython/wiki/ZooKeeper%E5%AD%A6%E4%B9%A0)
+### [2.1 ZooKeeper](https://github.com/jasonHjch/TechGo/wiki/ZooKeeper%E5%AD%A6%E4%B9%A0)
 ### 2.2 Redis
 ### 2.3 Mysql
 ### 2.4 ES
