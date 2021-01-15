@@ -1,5 +1,3 @@
-Welcome to the TechGo wiki!
-
 ## 1. 语言
 ### 1.1 Python
 ### 1.2 C++
@@ -10,6 +8,8 @@ Welcome to the TechGo wiki!
 ### 2.3 Mysql
 ### 2.4 ES
 ### 2.5 Nginx
+### 2.6 HTTP/HTTPS
+### 2.7 TCP/IP
 ## 3. 系统
 ### 3.1 内存管理
 ### 3.2 文件系统/IO
