@@ -36,6 +36,7 @@
 6. HTTPS的工作原理
 7. 常见的状态码
 8. Cookie和Session的区别> 
+[Cookie和Session]https://zhuanlan.zhihu.com/p/80716402   
 
 
 ### 2.7 TCP/IP
